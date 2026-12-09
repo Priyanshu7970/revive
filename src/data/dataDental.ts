@@ -155,7 +155,7 @@ export const FAQS: FAQItem[] = [
   }
 ];
 export const clinicData:Clinic = {
-    name: 'Revival',
+    name: 'Revive',
     location: 'IVY Botnica,wagholi',
     phone:
       '9856125672'
